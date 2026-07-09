@@ -1,0 +1,165 @@
+/* Custom Styles for E-commerce FAQ Chatbot */
+
+/* Custom Scrollbar for Chat Container */
+#chatContainer {
+    scrollbar-width: thin;
+    scrollbar-color: #4CAF50 #e2e8f0;
+}
+
+#chatContainer::-webkit-scrollbar {
+    width: 8px;
+}
+
+#chatContainer::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    border-radius: 4px;
+}
+
+#chatContainer::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #81C784 0%, #4CAF50 100%);
+    border-radius: 4px;
+}
+
+#chatContainer::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #4CAF50 0%, #81C784 100%);
+}
+
+/* Message Fade-in Animation */
+@keyframes messageFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.message-fade-in {
+    animation: messageFadeIn 0.3s ease-out;
+}
+
+/* Typing Indicator Animation */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+.animate-bounce {
+    animation: bounce 0.6s ease-in-out infinite;
+}
+
+/* Glassmorphism Effect for Input Area */
+.glassmorphism {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* Smooth Transitions */
+* {
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Focus Ring Animation */
+input:focus {
+    animation: focusRing 0.3s ease-out;
+}
+
+@keyframes focusRing {
+    from {
+        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+    }
+    to {
+        box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+    }
+}
+
+/* Button Hover Effect */
+button:hover {
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Loading State */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Pulse Animation for Online Status */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Ping Animation for Online Status */
+@keyframes ping {
+    75%, 100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+.animate-ping {
+    animation: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Selection Color */
+::selection {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+    #chatContainer {
+        padding: 1rem;
+    }
+    
+    .message-fade-in {
+        animation-duration: 0.2s;
+    }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+    #chatContainer::-webkit-scrollbar-thumb {
+        background: #81C784;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    .message-fade-in,
+    .animate-bounce,
+    .animate-ping,
+    .animate-pulse {
+        animation: none;
+    }
+    
+    * {
+        transition: none;
+    }
+}

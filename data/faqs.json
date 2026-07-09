@@ -1,0 +1,52 @@
+[
+  {
+    "intent": "shipping_policy",
+    "question": "What is your shipping policy?",
+    "answer": "We offer standard shipping (3-5 business days) and expedited shipping (1-2 business days). Free standard shipping is available on all orders over $50."
+  },
+  {
+    "intent": "return_policy",
+    "question": "How do I return an item?",
+    "answer": "You can return items within 30 days of receipt. Please visit our Returns Center, print the prepaid shipping label, and drop the package off at any authorized location."
+  },
+  {
+    "intent": "track_order",
+    "question": "How can I track my order?",
+    "answer": "Once your order ships, you will receive an email with a tracking number. You can also view your order status by logging into your account."
+  },
+  {
+    "intent": "payment_methods",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, MasterCard, American Express, Discover, PayPal, and Apple Pay."
+  },
+  {
+    "intent": "cancel_order",
+    "question": "Can I cancel or modify my order?",
+    "answer": "Orders can be canceled or modified within 1 hour of placement. Please contact our support team immediately if you need to make changes."
+  },
+  {
+    "intent": "international_shipping",
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we ship to over 100 countries. International shipping rates and delivery times vary by destination and will be calculated at checkout."
+  },
+  {
+    "intent": "out_of_stock",
+    "question": "What if an item I want is out of stock?",
+    "answer": "You can sign up for 'Back in Stock' email notifications on the product page. We'll email you as soon as the item becomes available."
+  },
+  {
+    "intent": "gift_cards",
+    "question": "Do you sell gift cards?",
+    "answer": "Yes! We offer both digital e-gift cards and physical gift cards ranging from $10 to $500."
+  },
+  {
+    "intent": "damaged_item",
+    "question": "What do I do if I received a damaged item?",
+    "answer": "We apologize for the inconvenience. Please contact our customer service within 48 hours of delivery with photos of the damaged item for a replacement or refund."
+  },
+  {
+    "intent": "customer_support",
+    "question": "How can I contact customer support?",
+    "answer": "Our customer support team is available 24/7 via live chat, email (support@ecommerce.com), or phone (1-800-123-4567)."
+  }
+]
